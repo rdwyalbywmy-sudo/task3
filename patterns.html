@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Details</title>
+    </head>
+    <body>
+        <form method="post">
+            <fieldset>
+            <label for="eg-phone">Egyptian Phone Number:</label>
+        
+            <input type="tel" id="eg-phone" name="eg-phone" pattern="^01[0-2,5]\d{8}$" required>
+            <br>
+            <p>Explanation: 11 digits, starts with 010, 011, 012, or 015, compliant with Egyptian phone number format</p>
+            <hr>
+            <label for="sa-phone" >Saudi Phone Number:</label>
+            <input type="tel" id="sa-phone" name="sa-phone" pattern="^05\d{8}$" required>
+            <br>
+            <p>Explanation: 10 digits, starts with 05, compliant with Saudi phone number format</p>
+            <hr>
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" pattern="^[a-zA-Z0-9_]{3,16}$" placeholder="radwa_2007" required>
+            <br>
+            <hr>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).{8,}$" required>
+            <br>
+            <hr>
+            <label for="national-id">National ID:</label>
+            <input type="text" id="national-id" name="national-id" pattern="^\d{14}$" required>
+            <hr>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        
+            </fieldset>
+        </form>
+    </body>
+</html>

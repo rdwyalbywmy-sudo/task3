@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Details</title>
+    </head>
+    <body>
+        <form method="post">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <label for="bio">About you(max 300 characters): </label>
+                <br>
+                <textarea id="bio" name="bio" rows="5" cols="40" maxlength="300"  placeholder="Write a short bio..."></textarea>
+                <br><hr>
+                <label for="cv">Upload your CV:</label>
+                <br>
+                <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx" required>
+                <br><hr>
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </fieldset>
+        </form>
+    </body>
+</html>

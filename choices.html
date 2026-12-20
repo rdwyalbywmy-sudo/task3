@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Choices</title>  
+    </head>
+    <body>
+        <form method="post">
+            <fieldset>
+                <legend>Payment Method</legend>
+                <label><input type="radio" name="payment" value="cash"> Cash</label>
+                <br>
+                <label><input type="radio" name="payment" value="visa"> Visa</label>
+                <br><br>
+                
+            </fieldset>
+            <br>
+            <fieldset>
+                    <legend>Hobbies</legend>
+                    <label><input type="checkbox" name="hobbies" value="reading"> Reading</label>
+                    <br>
+                    <label><input type="checkbox" name="hobbies" value="traveling"> Traveling</label>
+                    <br>
+                    <label><input type="checkbox" name="hobbies" value="sports"> Sports</label>
+                    <br>
+                    <label><input type="checkbox" name="hobbies" value="coding"> Coding</label>
+                    <br>
+                    <label><input type="checkbox" name="hobbies" value="gaming"> Gaming</label>
+
+                    
+                </fieldset>
+            <br>
+            <fieldset>
+                <legend>Government</legend>
+                <label for="gov">Select your government:</label>
+                <select id="gov" name="gov" required>
+                    <option value="" disabled selected>Select your government</option>"
+                    <option value="cairo">Cairo</option>
+                    <option value="giza">Giza</option>
+                    <option value="alexandria">Alexandria</option>
+                    <option value="luxor">Luxor</option>
+                    <option value="aswan">Aswan</option>
+                    <option value="sharm">Sharm El-Sheikh</option>
+                    <option value="hurghada">Hurghada</option>
+                </select>
+            </fieldset>
+            <br>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </form>
+    </body>
+
+</html>
